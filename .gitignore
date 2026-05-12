@@ -1,0 +1,13 @@
+# Do not commit installers or build artifacts until licensing/redistribution is ready.
+*.exe
+*.msi
+*.msix
+*.zip
+*.7z
+artifacts/
+publish/
+dist/
+bin/
+obj/
+.vs/
+*.user
